@@ -1,0 +1,96 @@
+/* =======================================================
+   全局基础设置
+   ======================================================= */
+body {
+    background-size: cover !important;
+    background-attachment: fixed !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* =======================================================
+   ☀️ 浅色模式专属配置 (Light Mode)
+   ======================================================= */
+:root {
+    --body-background: url('/img/bg-light.jpg');
+    
+    /* 核心改变：极低不透明度 (35%)，并带有一点点灰暖色，彻底透出夕阳 */
+    --glass-bg: rgba(245, 240, 235, 0.35);
+    --tag-bg: rgba(255, 255, 255, 0.4);
+}
+
+/* 浅色模式：卡片样式 */
+#right-sidebar .widget,
+.article-list article,
+.article-details {
+    background-color: var(--glass-bg) !important;
+    /* 模糊度拉到最大 (32px)，把背后的树叶光斑彻底糊成色块，字才看得清 */
+    backdrop-filter: blur(32px) !important; 
+    -webkit-backdrop-filter: blur(32px) !important;
+    
+    border-radius: 20px !important;
+    /* 边框调柔和，不再是刺眼的高光白 */
+    border: 1px solid rgba(255, 255, 255, 0.4) !important; 
+    /* 阴影稍微加深，增强悬浮的立体感 */
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.25) !important;
+    overflow: hidden; 
+}
+
+/* 浅色模式：文字颜色加深（对抗透明底） */
+.article-list article, 
+.article-details {
+    color: #2d3748 !important; /* 使用深石板灰，比纯黑更柔和高级 */
+}
+
+/* 浅色模式：标签样式 */
+.tagCloud .tagCloud-tags a {
+    background-color: var(--tag-bg) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    border-radius: 20px !important;
+    color: #1a202c !important; 
+    font-weight: 600 !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08) !important;
+}
+
+
+/* =======================================================
+   🌙 深色模式专属配置 (保持原样)
+   ======================================================= */
+:root {
+    &[data-scheme="dark"] {
+        --body-background: url('/img/bg-dark.jpg');
+        --glass-bg: rgba(45, 55, 72, 0.75);
+        --tag-bg: rgba(0, 0, 0, 0.2);
+    }
+}
+
+[data-scheme="dark"] #right-sidebar .widget,
+[data-scheme="dark"] .article-list article,
+[data-scheme="dark"] .article-details {
+    background-color: var(--glass-bg) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border-radius: 16px !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4) !important;
+}
+
+[data-scheme="dark"] .tagCloud .tagCloud-tags a {
+    background-color: var(--tag-bg) !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    border-radius: 20px !important;
+    color: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* =======================================================
+   🖱️ 交互动效
+   ======================================================= */
+.tagCloud .tagCloud-tags a:hover {
+    background-color: var(--accent-color) !important;
+    border-color: transparent !important;
+    transform: translateY(-3px) scale(1.05) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+    color: #fff !important;
+}

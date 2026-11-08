@@ -3,7 +3,7 @@ date = '2026-11-07T09:25:00+08:00'
 draft = false
 title = '关于我在大学的改变'
 image = "cover.jpg"
-categorious = []
+categorious = [""]
 tags = []
 description = "曾写于大一的一篇随笔，回头看，百感交集。"
 +++
