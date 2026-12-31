@@ -13,33 +13,62 @@ body {
    ======================================================= */
 :root {
     --body-background: url('/img/bg-light.jpg');
-    
-    /* 核心改变：极低不透明度 (35%)，并带有一点点灰暖色，彻底透出夕阳 */
     --glass-bg: rgba(245, 240, 235, 0.35);
     --tag-bg: rgba(255, 255, 255, 0.4);
 }
 
-/* 浅色模式：卡片样式 */
+/* 浅色模式：所有卡片外层统一毛玻璃 */
 #right-sidebar .widget,
 .article-list article,
-.article-details {
+.main-article,
+/* 🔥【修改高亮：新增】文章底部导航/附加容器也统一毛玻璃 */
+.post-navigation,
+.pagination,
+.related-contents,
+.comments,
+.main-article + div {
     background-color: var(--glass-bg) !important;
-    /* 模糊度拉到最大 (32px)，把背后的树叶光斑彻底糊成色块，字才看得清 */
-    backdrop-filter: blur(32px) !important; 
+    background-image: none !important; /* 防止内联渐变或默认背景图覆盖 */
+    backdrop-filter: blur(32px) !important;
     -webkit-backdrop-filter: blur(32px) !important;
-    
     border-radius: 20px !important;
-    /* 边框调柔和，不再是刺眼的高光白 */
-    border: 1px solid rgba(255, 255, 255, 0.4) !important; 
-    /* 阴影稍微加深，增强悬浮的立体感 */
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
     box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.25) !important;
-    overflow: hidden; 
+    overflow: hidden !important;
 }
 
-/* 浅色模式：文字颜色加深（对抗透明底） */
+/* 浅色模式：列表页卡片内部文字区透明 */
+.article-list article .article-details {
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* 浅色模式：单篇文章内部容器透明 */
+.main-article .article-details,
+.main-article .article-content,
+.main-article .article-footer {
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* 🔥【修改高亮：新增】浅色模式：底部容器内部子项透明，避免盖住毛玻璃 */
+.post-navigation > *,
+.pagination > *,
+.related-contents > *,
+.main-article + div > * {
+    background-color: transparent !important;
+}
+
+/* 浅色模式：文字颜色 */
 .article-list article, 
 .article-details {
-    color: #2d3748 !important; /* 使用深石板灰，比纯黑更柔和高级 */
+    color: #2d3748 !important;
 }
 
 /* 浅色模式：标签样式 */
@@ -56,7 +85,7 @@ body {
 
 
 /* =======================================================
-   🌙 深色模式专属配置 (保持原样)
+   🌙 深色模式专属配置 (Dark Mode)
    ======================================================= */
 :root {
     &[data-scheme="dark"] {
@@ -66,15 +95,52 @@ body {
     }
 }
 
+/* 深色模式：所有卡片外层统一毛玻璃 */
 [data-scheme="dark"] #right-sidebar .widget,
 [data-scheme="dark"] .article-list article,
-[data-scheme="dark"] .article-details {
+[data-scheme="dark"] .main-article,
+/* 🔥【修改高亮：新增】深色模式文章底部导航/附加容器也统一毛玻璃 */
+[data-scheme="dark"] .post-navigation,
+[data-scheme="dark"] .pagination,
+[data-scheme="dark"] .related-contents,
+[data-scheme="dark"] .comments,
+[data-scheme="dark"] .main-article + div {
     background-color: var(--glass-bg) !important;
+    background-image: none !important;
     backdrop-filter: blur(16px) !important;
     -webkit-backdrop-filter: blur(16px) !important;
     border-radius: 16px !important;
     border: 1px solid rgba(255, 255, 255, 0.15) !important;
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4) !important;
+    overflow: hidden !important;
+}
+
+/* 深色模式：列表页卡片内部文字区透明 */
+[data-scheme="dark"] .article-list article .article-details {
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* 深色模式：单篇文章内部容器透明 */
+[data-scheme="dark"] .main-article .article-details,
+[data-scheme="dark"] .main-article .article-content,
+[data-scheme="dark"] .main-article .article-footer {
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* 🔥【修改高亮：新增】深色模式：底部容器内部子项透明 */
+[data-scheme="dark"] .post-navigation > *,
+[data-scheme="dark"] .pagination > *,
+[data-scheme="dark"] .related-contents > *,
+[data-scheme="dark"] .main-article + div > * {
+    background-color: transparent !important;
 }
 
 [data-scheme="dark"] .tagCloud .tagCloud-tags a {
