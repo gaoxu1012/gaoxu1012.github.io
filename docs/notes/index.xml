@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>闲言碎语 on 旭小九的生存实录</title>
-        <link>https://gaoxu1012.github.io/notes/</link>
+        <link>http://localhost:1313/notes/</link>
         <description>Recent content in 闲言碎语 on 旭小九的生存实录</description>
         <generator>Hugo -- gohugo.io</generator>
-        <language>zh</language><atom:link href="https://gaoxu1012.github.io/notes/index.xml" rel="self" type="application/rss+xml" /></channel>
+        <language>zh</language><atom:link href="http://localhost:1313/notes/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>三首小情诗</title>
+            <link>http://localhost:1313/notes/%E4%B8%89%E9%A6%96%E5%B0%8F%E6%83%85%E8%AF%97/</link>
+            <pubDate>Fri, 01 Jan 2027 09:25:00 +0800</pubDate>
+            <guid>http://localhost:1313/notes/%E4%B8%89%E9%A6%96%E5%B0%8F%E6%83%85%E8%AF%97/</guid>
+            <description>&lt;hr&gt;&#xA;&lt;p&gt;黑格尔说过：密涅瓦的猫头鹰总在黄昏时起飞&lt;/p&gt;&#xA;&lt;p&gt;我是说我对你的爱总在日落后涌起&lt;/p&gt;&#xA;&lt;p&gt;哲学的反思往往滞后于现实&lt;/p&gt;&#xA;&lt;p&gt;所以我总是先爱你&lt;/p&gt;&#xA;&lt;p&gt;才后知后觉&lt;/p&gt;&#xA;&lt;p&gt;我爱你&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;语言的界限就是世界的界限&lt;/p&gt;&#xA;&lt;p&gt;你的名字在光折返的边界&lt;/p&gt;&#xA;&lt;p&gt;我说的出爱&lt;/p&gt;&#xA;&lt;p&gt;说的出永远&lt;/p&gt;&#xA;&lt;p&gt;却说不出你&lt;/p&gt;&#xA;&lt;p&gt;在我言说与不可言说之间&lt;/p&gt;&#xA;&lt;p&gt;世界因你多出一寸&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;他人即地狱&lt;/p&gt;&#xA;&lt;p&gt;为你我愿不堕永世轮回&lt;/p&gt;&#xA;&lt;p&gt;你的目光把我钉成我&lt;/p&gt;&#xA;&lt;p&gt;你的自由判我不自由&lt;/p&gt;&#xA;&lt;p&gt;我仍选择&lt;/p&gt;&#xA;&lt;p&gt;在你的地狱里&lt;/p&gt;&#xA;&lt;p&gt;此刻我在&lt;/p&gt;&#xA;</description>
+        </item></channel>
 </rss>

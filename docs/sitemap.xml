@@ -2,58 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://gaoxu1012.github.io/essays/%E4%BB%8E%E7%BB%93%E6%9E%84%E6%80%A7%E5%8F%99%E4%BA%8B%E4%B8%8E%E4%BA%8B%E7%89%A9%E5%8F%91%E5%B1%95%E8%A7%84%E5%BE%8B%E6%80%9D%E8%80%83%E4%B8%AA%E4%BA%BA%E5%88%9B%E4%BC%A4%E4%B8%8E%E6%9C%AA%E6%9D%A5/</loc>
+    <loc>http://localhost:1313/notes/%E4%B8%89%E9%A6%96%E5%B0%8F%E6%83%85%E8%AF%97/</loc>
+    <lastmod>2027-01-01T09:25:00+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2027-01-01T09:25:00+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/essays/%E4%BB%8E%E7%BB%93%E6%9E%84%E6%80%A7%E5%8F%99%E4%BA%8B%E4%B8%8E%E4%BA%8B%E7%89%A9%E5%8F%91%E5%B1%95%E8%A7%84%E5%BE%8B%E6%80%9D%E8%80%83%E4%B8%AA%E4%BA%BA%E5%88%9B%E4%BC%A4%E4%B8%8E%E6%9C%AA%E6%9D%A5/</loc>
     <lastmod>2026-12-31T09:25:00+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/essays/%E5%85%B3%E4%BA%8E%E4%B9%B0%E5%9B%9E%E4%B8%80%E6%9C%AC%E6%97%A5%E5%8E%86/</loc>
+    <loc>http://localhost:1313/essays/%E5%85%B3%E4%BA%8E%E4%B9%B0%E5%9B%9E%E4%B8%80%E6%9C%AC%E6%97%A5%E5%8E%86/</loc>
     <lastmod>2026-12-31T09:25:00+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/essays/%E5%85%B3%E4%BA%8E%E4%BB%BB%E5%8A%A1%E6%97%B6%E9%97%B4%E5%92%8C%E7%B2%BE%E5%8A%9B%E7%AE%A1%E7%90%86/</loc>
+    <loc>http://localhost:1313/essays/%E5%85%B3%E4%BA%8E%E4%BB%BB%E5%8A%A1%E6%97%B6%E9%97%B4%E5%92%8C%E7%B2%BE%E5%8A%9B%E7%AE%A1%E7%90%86/</loc>
     <lastmod>2026-12-31T09:25:00+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/</loc>
-    <lastmod>2026-12-31T09:25:00+08:00</lastmod>
-  </url><url>
-    <loc>https://gaoxu1012.github.io/essays/%E5%85%B3%E4%BA%8E%E6%94%B9%E5%91%BD/</loc>
+    <loc>http://localhost:1313/essays/%E5%85%B3%E4%BA%8E%E6%94%B9%E5%91%BD/</loc>
     <lastmod>2026-11-07T09:43:36+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/essays/%E5%86%99%E7%BB%99%E7%AC%94%E5%8F%8B%E7%9A%84%E4%B8%80%E5%B0%81%E4%BF%A1/</loc>
+    <loc>http://localhost:1313/essays/%E5%86%99%E7%BB%99%E7%AC%94%E5%8F%8B%E7%9A%84%E4%B8%80%E5%B0%81%E4%BF%A1/</loc>
     <lastmod>2026-11-07T09:37:50+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/essays/%E5%85%B3%E4%BA%8E%E6%88%91%E5%9C%A8%E5%A4%A7%E5%AD%A6%E7%9A%84%E6%94%B9%E5%8F%98/</loc>
+    <loc>http://localhost:1313/essays/%E5%85%B3%E4%BA%8E%E6%88%91%E5%9C%A8%E5%A4%A7%E5%AD%A6%E7%9A%84%E6%94%B9%E5%8F%98/</loc>
     <lastmod>2026-11-07T09:25:00+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/categories/</loc>
+    <loc>http://localhost:1313/tags/obsidian/</loc>
     <lastmod>2026-11-05T22:16:16+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/categories/ceshi/</loc>
+    <loc>http://localhost:1313/tags/</loc>
     <lastmod>2026-11-05T22:16:16+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/tags/obsidian/</loc>
+    <loc>http://localhost:1313/shares/obsidian%E4%BD%BF%E7%94%A8%E7%BB%8F%E9%AA%8C/</loc>
     <lastmod>2026-11-05T22:16:16+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/post/</loc>
-    <lastmod>2026-11-06T13:47:48+08:00</lastmod>
-  </url><url>
-    <loc>https://gaoxu1012.github.io/tags/</loc>
+    <loc>http://localhost:1313/tags/%E7%9F%A5%E8%AF%86%E7%AE%A1%E7%90%86/</loc>
     <lastmod>2026-11-05T22:16:16+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/post/first-post/</loc>
-    <lastmod>2026-11-06T13:47:48+08:00</lastmod>
+    <loc>http://localhost:1313/categories/</loc>
   </url><url>
-    <loc>https://gaoxu1012.github.io/shares/obsidian%E4%BD%BF%E7%94%A8%E7%BB%8F%E9%AA%8C/</loc>
-    <lastmod>2026-11-05T22:16:16+08:00</lastmod>
-  </url><url>
-    <loc>https://gaoxu1012.github.io/tags/%E7%9F%A5%E8%AF%86%E7%AE%A1%E7%90%86/</loc>
-    <lastmod>2026-11-05T22:16:16+08:00</lastmod>
-  </url><url>
-    <loc>https://gaoxu1012.github.io/shares/</loc>
+    <loc>http://localhost:1313/shares/</loc>
     <lastmod>2026-11-07T10:01:20+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/notes/</loc>
+    <loc>http://localhost:1313/notes/</loc>
     <lastmod>2026-11-07T10:01:20+08:00</lastmod>
   </url><url>
-    <loc>https://gaoxu1012.github.io/essays/</loc>
+    <loc>http://localhost:1313/essays/</loc>
     <lastmod>2026-11-07T10:01:20+08:00</lastmod>
   </url>
 </urlset>
