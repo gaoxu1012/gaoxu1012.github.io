@@ -40,11 +40,15 @@
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
   </url><url>
+    <loc>http://localhost:1313/page/</loc>
+  </url><url>
     <loc>http://localhost:1313/shares/</loc>
     <lastmod>2026-11-07T10:01:20+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/notes/</loc>
     <lastmod>2026-11-07T10:01:20+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/page/links/</loc>
   </url><url>
     <loc>http://localhost:1313/essays/</loc>
     <lastmod>2026-11-07T10:01:20+08:00</lastmod>
